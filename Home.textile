@@ -8,3 +8,5 @@ The window is resizable and always on top but can be minimized.
 Enjoy.
 
 !https://github.com/siralexbox/Countdown-Alpha-UDP/blob/master/Countdown.PNG(Example)!
+
+!https://github.com/siralexbox/Countdown-Alpha-UDP/blob/master/Coutdown_smal.PNG(Example)!
