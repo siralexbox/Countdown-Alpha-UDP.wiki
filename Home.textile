@@ -7,4 +7,4 @@ Eventualy the broadcast address would be 192.168.0.255 in a 192.168.0.xxx networ
 The window is resizable and always on top but can be minimized.
 Enjoy.
 
-![Timer example](https://github.com/siralexbox/Countdown-Alpha-UDP/blob/master/Countdown.PNG)
+!https://github.com/siralexbox/Countdown-Alpha-UDP/blob/master/Countdown.PNG(Example)!
